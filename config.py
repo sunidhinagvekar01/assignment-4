@@ -1,0 +1,1 @@
+print("new file config.py has been created")
